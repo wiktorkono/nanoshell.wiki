@@ -9,9 +9,3 @@ __We hope you'll find the Nanoshell documentation useful.__
 * Notes
 * Installation guide
 * Creating add-ons
-
-***
-
-> The Nanoshell documentation is still being written. We'll be updating it frequently as Nanoshell improves over time.
-
-If you've got any ideas on how to improve the documentation, or if you found any issues with it, please reach us on our Discord!
