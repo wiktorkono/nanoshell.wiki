@@ -8,4 +8,4 @@ __We hope you'll find the Nanoshell documentation useful.__
 ## Contents
 * Notes
 * Installation guide
-* Creating add-ons
+* [Creating addons](https://github.com/wiktorkono/nanoshell/wiki/Creating-add%E2%80%90ons)
