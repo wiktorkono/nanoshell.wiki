@@ -9,3 +9,4 @@ __We hope you'll find the Nanoshell documentation useful.__
 * Notes
 * Installation guide
 * [Creating addons](https://github.com/wiktorkono/nanoshell/wiki/Creating-add%E2%80%90ons)
+* [Using the Nanoshell Library and coloramasetup in Your Addons](https://github.com/wiktorkono/nanoshell/wiki/Using-the-Nanoshell-Library-and-coloramasetup-in-Your-Addons)
