@@ -54,7 +54,6 @@ The Nanoshell Library is a collection of variables that provide crucial informat
 - `systemPlatform`: The platform on which Nanoshell is running (`win`, `linux`, `darwin`).
 - `addonCount`: The total number of addons installed.
 - `addonScriptCount`: The total number of addon scripts available.
-- `systemScreenResolution`: The system's screen resolution.
 
 ### Example Usage
 
