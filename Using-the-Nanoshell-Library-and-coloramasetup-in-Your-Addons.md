@@ -44,6 +44,9 @@ from bin.coloramasetup import a as accentColor, r as resetColor
 
 By importing these libraries, you can now use the provided variables and colors in your addon to create a more integrated and user-friendly experience.
 
+> [!TIP]
+> It is a good practice to only import the functions or/and variables you need from any of the libraries instead of importing all of them, most of which you won't use anyway.
+
 ## 1. The Nanoshell Library (`nanoshell_lib.py`)
 
 The Nanoshell Library is a collection of variables that provide crucial information about the Nanoshell environment. It is located in the `bin/` directory and can be imported into your addons to access this data.
